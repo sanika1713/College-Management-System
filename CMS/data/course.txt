@@ -1,0 +1,6 @@
+C201, Python Basics, Introduction to Python programming, T101
+C202, Advanced Java, OOP and advanced Java concepts, T102
+C203, SQL & Database, SQL queries and DBMS concepts, T103
+C204, Web Development, HTML CSS JavaScript full course, T104
+C205, Data Structures, DSA concepts using C & Java, T105
+C206, java, Basic java, T101

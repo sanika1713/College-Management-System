@@ -1,0 +1,5 @@
+T101, Rohan Sharma, Python, 45000
+T102, Neha Verma, Java, 47000
+T103, Amit Patil, Database, 50000
+T104, Meera Kulkarni, Web Development, 46000
+T105, Sanjay Rao, Data Structures, 52000
